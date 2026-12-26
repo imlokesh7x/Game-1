@@ -1,0 +1,6 @@
+{
+  "name": "Papercrash",
+  "description": "Face-to-face two-player real-time physics elastic slingshot shockwave arena crafted as a whimsical paper diorama with customizable skins and gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

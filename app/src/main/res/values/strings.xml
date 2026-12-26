@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Papercrash</string>
+    <string name="tagline">Face-to-Face Paper Physics Duel</string>
+    <string name="action_quick_duel">Quick Duel</string>
+    <string name="action_workshop">Workshop</string>
+    <string name="action_rematch">Rematch</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_exit_home">Title</string>
+    <string name="action_reset_defaults">Reset</string>
+    <string name="action_randomize">Wild Mix</string>
+    <string name="action_pulse">PULSE</string>
+    <string name="player_1_label">P1</string>
+    <string name="player_2_label">P2</string>
+    <string name="workshop_title">Craft Workshop</string>
+    <string name="tab_skins">Skins</string>
+    <string name="tab_arenas">Arenas</string>
+    <string name="tab_rules">Rules</string>
+    <string name="cd_hero_banner">Paper diorama hero scene with origami fox and beetle slingshotting shockwaves</string>
+    <string name="cd_arena_backdrop">Hand-crafted paper diorama circular arena backdrop</string>
+    <string name="cd_pause_game">Pause match</string>
+    <string name="cd_toggle_sound">Toggle sound effects</string>
+    <string name="cd_toggle_haptics">Toggle haptics</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_trigger_pulse">Trigger shockwave pulse</string>
+    <string name="label_drag_to_sling">PULL &amp; SNAP</string>
+    <string name="label_paused">Match Paused</string>
+    <string name="label_round">ROUND</string>
+    <string name="label_wins_round">WINS ROUND!</string>
+    <string name="label_champion">CHAMPION!</string>
+    <string name="label_draw">DOUBLE SNAP!</string>
+    <string name="label_go">SNAP!</string>
+</resources>
